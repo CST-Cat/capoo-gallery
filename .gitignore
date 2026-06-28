@@ -1,0 +1,43 @@
+# Ignore everything by default. This repository is the static preview site.
+*
+
+# Site entry and metadata.
+!index.html
+!README.md
+!.nojekyll
+!.gitignore
+
+# GitHub Pages workflow.
+!.github/
+!.github/workflows/
+!.github/workflows/pages.yml
+
+# Static search data.
+!data/
+!data/gallery.json
+!data/tfidf_index.json
+
+# Compressed sticker assets only.
+!gifs/
+!gifs/**/
+!gifs/**/*.gif
+
+# Local/runtime noise.
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.log
+compress*.log
+
+# Do not publish source or regenerated uncompressed asset folders.
+gifs-vault/
+frames/
+gifs_raw/
+gifs_original/
+gifs_uncompressed/
+gifs_webp/
+gifs_tgs/
+*_raw/
+*_original/
+*_uncompressed/
